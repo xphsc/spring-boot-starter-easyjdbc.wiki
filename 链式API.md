@@ -33,7 +33,7 @@
    ##     分页查询
 ~~~
 // 查询器
-        JdbcSelector selector= easyJdbcTemplate.selector()
+         EasyJdbcSelector jdbcSelector= easyJdbcTemplate.selector()
         .SELECT("user_name")
         .FROM("t_user")
         .WHERE("name=?")
