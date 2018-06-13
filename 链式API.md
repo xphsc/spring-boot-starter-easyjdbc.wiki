@@ -12,7 +12,7 @@
   ##      统计条目
 ~~~
         User user = easyJdbcTemplate.selector()
-        .SELECT("name")
+        .SELECT("user_ame")
         .FROM("t_user")
         .WHERE("user_name=?")
      
