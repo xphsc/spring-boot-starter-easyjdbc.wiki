@@ -40,7 +40,7 @@
         .WHERE("status=?")
         .parameters("张三");
 // 总数
-        int count = selector.count();
+        int count = jdbcSelector.count();
 // 列表
         List<User> users = selector
         .entityClass(User.class)
