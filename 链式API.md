@@ -25,11 +25,21 @@
         List<User> users = easyJdbcTemplate.selector()
         .SELECT("user_name")
         .FROM("t_user")
-        .WHERE("name=?")
+        .WHERE("u.user_name=?")
         .entityClass(User.class)
         .parameters("张三")
         .list();
 ~~~
+## INNER_JOIN 语句
+ List<User> users = easyJdbcTemplate.selector()
+        .SELECT("u.user_name")
+        .FROM("t_user   u")
+        .INNER_JOIN("t_user1 u1 on u.uid = u1.id")//innerJoin语句
+        .WHERE("u.user_name=?")
+        .entityClass(User.class)
+        .parameters("张三")
+        .list();
+
    ##     分页查询
 ~~~
 // 查询器
