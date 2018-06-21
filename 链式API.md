@@ -47,8 +47,7 @@
          EasyJdbcSelector jdbcSelector= easyJdbcTemplate.selector()
         .SELECT("user_name")
         .FROM("t_user")
-        .WHERE("name=?")
-        .WHERE("status=?")
+        .WHERE("user_name=?")
         .parameters("张三");
 // 总数
         int count = jdbcSelector.count();
