@@ -31,6 +31,7 @@
         .list();
 ~~~
 ## INNER_JOIN 语句
+~~~
  List<User> users = easyJdbcTemplate.selector()
         .SELECT("u.user_name")
         .FROM("t_user   u")
@@ -39,7 +40,7 @@
         .entityClass(User.class)
         .parameters("张三")
         .list();
-
+~~~
    ##     分页查询
 ~~~
 // 查询器
