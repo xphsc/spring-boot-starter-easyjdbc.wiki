@@ -35,7 +35,7 @@
  List<User> users = easyJdbcTemplate.selector()
         .SELECT("u.user_name")
         .FROM("t_user   u")
-        .INNER_JOIN("t_user1 u1 on u.uid = u1.id")//innerJoin语句
+        .INNER_JOIN("t_user1 u1 on u1.uid = u.id")//innerJoin语句
         .WHERE("u.user_name=?")
         .entityClass(User.class)
         .parameters("张三")
